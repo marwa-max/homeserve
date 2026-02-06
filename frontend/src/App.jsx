@@ -20,7 +20,7 @@ function App() {
   return (
     <AuthProvider>
       <LangProvider>
-        <BrowserRouter>
+        <BrowserRouter basename="/homeserve">
           <div className="min-h-screen flex flex-col">
             <Navbar />
             <main className="flex-grow">
